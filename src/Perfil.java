@@ -5,5 +5,17 @@ public class Perfil {
     }
 }
 class Estudos {
-    public static void
+    public static void main (String[] args) {
+        System.out.println("Anotacoes de Estudos Java");
+    }
+}
+class Soma {
+    public static void main (String[] args) {
+        System.out.println(10+5);
+    }
+}
+class Subtracao {
+    public static void main(String[] args) {
+        System.out.println(10-5);
+    }
 }
